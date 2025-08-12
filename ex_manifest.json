@@ -1,0 +1,95 @@
+
+
+{
+    "name": "Wood Wood",
+
+    "short_name": "Wood Wood",
+
+    "description": "Interior Design Company, House Construction, Commercial Renovation in Seri Kembangan, Selangor, KL, Malaysia | Woodwood Design",
+
+    "icons": [
+        {
+
+            "src": "https://cdn1.npcdn.net/images/1725614908logo-300px.png?md5id=76565ca91f9be8650a0f81f0d5de106b&new_width=128&new_height=128&w=1734582500&off_wm=1",
+
+            "sizes": "128x128",
+
+            "type": "image/png"
+
+        },
+
+        {
+
+            "src": "https://cdn1.npcdn.net/images/1725614908logo-300px.png?md5id=76565ca91f9be8650a0f81f0d5de106b&new_width=192&new_height=192&w=1734582500&off_wm=1",
+
+            "sizes": "192x192",
+
+            "type": "image/png"
+
+        },
+
+        {
+
+            "src": "https://cdn1.npcdn.net/images/1725614908logo-300px.png?md5id=76565ca91f9be8650a0f81f0d5de106b&new_width=384&new_height=384&w=1734582500&off_wm=1",
+
+            "sizes": "384x384",
+
+            "type": "image/png"
+
+        },
+
+         {
+
+            "src": "https://cdn1.npcdn.net/images/1725614908logo-300px.png?md5id=76565ca91f9be8650a0f81f0d5de106b&new_width=512&new_height=512&w=1734582500&off_wm=1",
+
+            "sizes": "512x512",
+
+            "type": "image/png"
+
+        }
+
+    ],
+
+    "shortcuts": [
+        {
+          "name": "Home",
+          "short_name": "Home",
+          "description": "Explore more about us!",
+          "url": "https://www.woodwooddesign.com/",
+          "icons": [{ "src": "https://cdn1.npcdn.net/img/1619593400home.png", "sizes": "192x192" }]
+        },
+        {
+          "name": "Contact Us",
+          "short_name": "Contact Us",
+          "description": "Contact us now for further information!",
+          "url": "https://www.woodwooddesign.com/contactus/",
+          "icons": [{ "src": "https://cdn1.npcdn.net/img/1619593408contact.png", "sizes": "192x192" }]
+        },
+        {
+          "name": "WhatsApp Us",
+          "short_name": "WhatsApp Us",
+          "description": "WhatsApp Us now!",
+          "url": "https://www.woodwooddesign.com/whatsappme/",
+          "icons": [{ "src": "https://cdn1.npcdn.net/img/1619593355whatsapp2.png", "sizes": "192x192" }]
+        }
+        
+    ],
+    "related_applications": [
+        {
+            "platform": "webapp",
+            "url": "https://www.woodwooddesign.com/manifest.json"
+        }
+    ],
+
+    "theme_color": "#333333",
+
+    "background_color": "#ffffff",
+
+    "display": "standalone",
+
+    "orientation":"portrait",
+
+    "start_url": "https://www.woodwooddesign.com/index.html"
+
+
+}
